@@ -1,0 +1,8 @@
+# group FZGN - algorithm: SRTF
+# name arrival burst priority
+P1 0 9 1
+P2 0 8 1
+P3 0 7 5
+P4 3 5 4
+P5 5 1 5
+P6 8 8 5

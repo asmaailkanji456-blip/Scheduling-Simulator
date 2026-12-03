@@ -1,0 +1,30 @@
+CPU SCHEDULING SIMULATOR | GROUP FZGN | FCFS vs SRTF
+
+=== FCFS ===
+Gantt: P1 0-9 | P2 9-17 | P3 17-24 | P4 24-29 | P5 29-30 | P6 30-38
+Proc   Arrival  Burst  Finish    Turn    Wait    Resp
+P1           0      9       9       9       0       0
+P2           0      8      17      17       9       9
+P3           0      7      24      24      17      17
+P4           3      5      29      26      21      21
+P5           5      1      30      25      24      24
+P6           8      8      38      30      22      22
+Averages: turnaround=21.83, waiting=15.50, response=15.50
+CPU idle=0, utilization=100.00%, switches=5
+
+=== SRTF ===
+Gantt: P3 0-5 | P5 5-6 | P3 6-8 | P4 8-13 | P2 13-21 | P6 21-29 | P1 29-38
+Proc   Arrival  Burst  Finish    Turn    Wait    Resp
+P1           0      9      38      38      29      29
+P2           0      8      21      21      13      13
+P3           0      7       8       8       1       0
+P4           3      5      13      10       5       5
+P5           5      1       6       1       0       0
+P6           8      8      29      21      13      13
+Averages: turnaround=16.50, waiting=10.17, response=10.00
+CPU idle=0, utilization=100.00%, switches=6
+
+=== COMPARISON (lower is better) ===
+Waiting     FCFS=15.50 SRTF=10.17 Winner=SRTF
+Turnaround  FCFS=21.83 SRTF=16.50 Winner=SRTF
+Response    FCFS=15.50 SRTF=10.00 Winner=SRTF
